@@ -1,5 +1,15 @@
 # Fraud Intelligence
 
+[![Live App](https://img.shields.io/badge/Streamlit-Live_App-red)](https://fraud-intelligence-nk9e4qssqn8bl5m3paifrm.streamlit.app)
+
+## Demo interactiva
+
+[Acceder a Fraud Intelligence](https://fraud-intelligence-nk9e4qssqn8bl5m3paifrm.streamlit.app)
+
+Explora los indicadores financieros, evalúa nuevas
+transacciones y simula diferentes estrategias de
+detección de fraude.
+
 Sistema de detección de fraude financiero mediante
 Machine Learning, análisis de datos y simulación económica.
 
@@ -85,6 +95,26 @@ streamlit run app.py
 El dataset es sintético y presenta patrones que
 quizás pueden facilitar la clasificación del fraude.
 
+## Estructura del repositorio
+
+- app.py: interfaz principal de Streamlit.
+- predictor.py: procesamiento y predicción de transacciones.
+- consultas_web.py: acceso a los datos exportados.
+- datos_web/: indicadores y resultados del modelo.
+- random_forest.pkl: modelo entrenado.
+- requirements.txt: dependencias del proyecto.
+- .streamlit/: configuración visual de la aplicación.
+
+## Validación del modelo
+
+| Conjunto | Transacciones | Fraudes |
+|---|---:|---:|
+| Entrenamiento | 3,792,821 | 3,175 |
+| Validación | 1,276,276 | 780 |
+| Prueba | 1,293,523 | 4,258 |
+
+Se utilizó una división temporal para respetar
+el orden cronológico de las transacciones.
 
 ## Autor
 
